@@ -133,10 +133,10 @@ export default function NovaAssistant() {
                 <Sparkles className="h-5 w-5 text-accent-400" />
               </span>
               <div>
-                <p className="font-display text-sm font-bold text-white">Nova</p>
+                <p className="font-display text-sm font-bold text-white">Nova AI</p>
                 <p className="flex items-center gap-1.5 text-[11px] text-emerald-300">
                   <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-                  AI Assistant — demo
+                  AI Assistant —
                 </p>
               </div>
             </div>
