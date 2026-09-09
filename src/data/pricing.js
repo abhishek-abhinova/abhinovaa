@@ -1,0 +1,61 @@
+export const PRICING_PLANS = [
+  {
+    id: 'startup',
+    name: 'STARTUP',
+    base: 7999,
+    tagline: 'Get online with a clean, professional website.',
+    popular: false,
+    features: [
+      'Business website (up to 5 pages)',
+      'Modern, responsive design',
+      'Contact form & WhatsApp integration',
+      'Basic SEO setup',
+      'Mobile-friendly on all devices',
+      'Delivery support',
+    ],
+    cta: 'Start Your Project',
+  },
+  {
+    id: 'professional',
+    name: 'PROFESSIONAL',
+    base: 14999,
+    tagline: 'A stronger online presence with premium design.',
+    popular: true,
+    features: [
+      'Everything in Startup',
+      'Up to 10 pages',
+      'Advanced UI/UX design',
+      'Speed & performance optimisation',
+      'On-page SEO foundation',
+      'Blog / news section',
+      'Post-launch support',
+    ],
+    cta: 'Get The Professional Plan',
+  },
+  {
+    id: 'business',
+    name: 'BUSINESS',
+    base: 29999,
+    tagline: 'A complete digital setup for growing businesses.',
+    popular: false,
+    features: [
+      'Everything in Professional',
+      'E-commerce or custom functionality',
+      'CRM integration',
+      'AI chatbot (intro)',
+      'Advanced analytics setup',
+      'Priority support',
+    ],
+    cta: 'Build My Business',
+  },
+]
+
+export const ADDITIONAL_PRICING = [
+  { label: 'Mobile App', base: 20000, suffix: '+', note: 'Starting price' },
+  { label: 'CRM', base: 9999, suffix: '+', note: 'Starting price' },
+  { label: 'Social Media Management', base: 4999, suffix: '/mo', note: 'Starting price' },
+  { label: 'E-Commerce', base: null, note: 'Custom Quote' },
+  { label: 'AI Automation', base: null, note: 'Custom Quote' },
+  { label: 'Digital Marketing', base: null, note: 'Custom Quote' },
+  { label: 'Custom Software', base: null, note: 'Custom Quote' },
+]
