@@ -20,7 +20,7 @@ export const FOUNDER = {
   links: {
     linkedin: 'https://www.linkedin.com/in/abhishek-shukla-prayagraj',
     github: 'https://github.com/abhishek-abhinova',
-    portfolio: 'https://abhishekportfolio.netlify.app',
+    portfolio: 'https://abhishekportofolio.netlify.app',
   },
   timeline: [
     { year: '2023', text: 'Started learning web development & AI' },
