@@ -355,9 +355,9 @@ export default function Team() {
         </div>
 
         {/* co-founder */}
-        <div className="mt-6">
+        {/* <div className="mt-6">
           <CoFounderCard />
-        </div>
+        </div> */}
 
         {/* core team heading */}
         <div className="mt-14 text-center">
